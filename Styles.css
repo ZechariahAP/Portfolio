@@ -82,16 +82,17 @@ img {
     float: none;
     padding: 0px;
     margin: 0px 20px 0px 20px;
-    border: 5px solid #A589;
+    border: 5px groove #302f4d;
 }
 h2 {
     color: #F0D3D7;
     padding-left: 10px;
     line-height: 150%;
-    text-shadow:-5px 5px 0px black;
+    text-shadow:-4px 3px 0px black;
 }
 body {
     background-color: #120D31;
+    background-image: radial-gradient(#302f4d, #120d31);
     display: block;
     padding-bottom: 20px;
     margin: 0px;
@@ -106,7 +107,6 @@ body > p {
     border: 0px;
     padding: 10px;
     padding-bottom: 20px;
-    background-color: #120D31;
     text-align: left;
     color: #F0D3D7;
     display:flex;
@@ -121,6 +121,7 @@ footer {
     width: 100%;
     margin-left: 0;
     box-sizing: border-box;
+    position: absolute;
 }
 form {
     display: flex;
