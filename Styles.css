@@ -63,7 +63,7 @@ body > p {
     padding: 10px;
     position: sticky;
     top: 0px;
-    z-index: 1000;
+    z-index: 10;
     overflow: hidden; 
 }
 .navbar > ul {
