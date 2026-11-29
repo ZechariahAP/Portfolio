@@ -65,7 +65,7 @@ a {
 }
 
 .nav-links a {
-    color: #F0D3D7;
+    color: #EC748C;
     font-size: 16px;
     transition: 0.3s ease;
 }
@@ -332,7 +332,7 @@ a {
 }
 
 .footer-links a {
-    color: #A57982;
+    color: #EC748C;
     transition: 0.3s ease;
 }
 
@@ -648,13 +648,13 @@ a {
 .contact-link {
     display: inline-block;
     margin-top: 15px;
-    color: #A57982;
+    color: #EC748C;
     font-weight: bold;
     transition: 0.3s ease;
 }
 
 .contact-link:visited {
-    color: #A57982;
+    color: #EC748C;
 }
 
 .contact-link:hover {
