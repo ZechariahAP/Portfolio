@@ -1,35 +1,115 @@
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
+    <title>Contact | Zechariah's Portfolio</title>
     <link rel="stylesheet" href="Styles.css">
 </head>
+<body>
+
 <header>
     <nav class="navbar">
-        <ul>
-            <li>
-                <a href="https://zechariahap.github.io/Portfolio/index.html">Home</a>
-                <a href="https://zechariahap.github.io/Portfolio/Contact.html">Contact</a>
-                <a href="https://zechariahap.github.io/Portfolio/Feedback.html">Feedback</a>
-                <a href="https://zechariahap.github.io/Portfolio/Projects.html">Projects</a>
-            </li>
+        <a href="index.html" class="logo">
+            <img src="images/ZPlogo.png" alt="ZP Logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Projects.html">Projects</a></li>
+            <li><a href="Contact.html" class="active">Contact</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
         </ul>
     </nav>
 </header>
-<body>
-    <h1 class="PageTitle">
-        Contact Information
-    </h1>
-    <p>Email: example@example.com</p>
-    <p>Phone: (123) 456-7890</p>
-</body>
-<footer>
-  <p>© 2026 My Website</p>
-  <address>Contact: info@mywebsite.com</address>
-  <nav>
-    <a href="about.html">About Us</a> |
-    <a href="privacy.html">Privacy Policy</a>
-  </nav>
+
+<main>
+
+    <section class="page-hero">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>Contact Me</h1>
+        <p>
+            Have a question, opportunity, or idea? I'd love to hear from you.
+        </p>
+    </section>
+
+    <section class="contact-section">
+
+        <div class="contact-intro">
+            <h2>Get In Touch</h2>
+            <p>
+                I'm open to discussing opportunities, collaborations,
+                projects, or simply connecting with others in the
+                software development community.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <!-- Email -->
+            <article class="contact-card">
+                <div class="contact-icon">✉</div>
+                <h3>Email</h3>
+                <p>The best way to reach me directly.</p>
+                <a href="mailto:YOUR-EMAIL@example.com"
+                   class="contact-link">
+                    Send an Email
+                </a>
+            </article>
+
+            <!-- GitHub -->
+            <article class="contact-card">
+                <div class="contact-icon">⌘</div>
+                <h3>GitHub</h3>
+                <p>Explore my code and development projects.</p>
+                <a href="https://github.com/YOUR-USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contact-link">
+                    Visit GitHub
+                </a>
+            </article>
+
+            <!-- LinkedIn -->
+            <article class="contact-card">
+                <div class="contact-icon">in</div>
+                <h3>LinkedIn</h3>
+                <p>Connect with me professionally.</p>
+                <a href="https://www.linkedin.com/in/YOUR-USERNAME/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contact-link">
+                    Visit LinkedIn
+                </a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="contact-cta">
+        <p class="eyebrow">THANK YOU FOR VISITING</p>
+        <h2>I look forward to hearing from you.</h2>
+        <p>Feel free to explore my projects or leave feedback on my website.</p>
+        <a href="Projects.html" class="btn btn-primary">Explore Projects</a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <img src="images/ZPlogo.png" alt="ZP Logo" class="footer-logo">
+    <p>Designed and developed by Zechariah.</p>
+
+    <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="Projects.html">Projects</a>
+        <a href="Contact.html">Contact</a>
+        <a href="Feedback.html">Feedback</a>
+    </nav>
+
+    <p class="copyright">&copy; 2026 Zechariah. All rights reserved.</p>
 </footer>
+
+</body>
 </html>
