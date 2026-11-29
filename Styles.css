@@ -48,12 +48,18 @@ h1 {
     font-size: 50px;
 }
 .skills {
-    margin: 10px;
     color: #F0D3D7;
-    padding-top: 30px;
-    padding-bottom: 20px;
     line-height: 150%;
     font-size: 50px;
+    text-align: center;
+    
+}
+ul.skillslist {
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 10 10 10;
+    width: 15%;
+    font-size: 18px;
 }
 article {
     display: inline-block;
