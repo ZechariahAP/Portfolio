@@ -88,6 +88,7 @@ h2 {
     color: #F0D3D7;
     padding-left: 10px;
     line-height: 150%;
+    text-shadow:-5px 5px 0px black;
 }
 body {
     background-color: #120D31;
@@ -97,6 +98,7 @@ body {
     font-size: 18px;
     line-height: 150%;
     color: #F0D3D7;
+    text-shadow: 1px 3px 5px black;
 }
 body > p {
     font-family: Arial, sans-serif;
@@ -116,9 +118,9 @@ footer {
     text-shadow: -2px 1px 3px black;
     padding: 10px;
     overflow: hidden;
-    position:static;
-    bottom: 0;
     width: 100%;
+    margin-left: 0;
+    box-sizing: border-box;
 }
 form {
     display: flex;
