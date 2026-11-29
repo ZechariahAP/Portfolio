@@ -116,10 +116,14 @@ footer {
     text-shadow: -2px 1px 3px black;
     padding: 10px;
     overflow: hidden;
+    position:static;
+    bottom: 0;
+    width: 100%;
 }
 form {
     display: flex;
     flex-direction: column;
     align-items: center;
     margin-top: 20px;
+    text-shadow:-2px 2px 2px black;
 }
