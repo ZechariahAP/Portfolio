@@ -9,16 +9,21 @@ h1 {
     color: #F0D3D7;
     padding-top: 30px;
     padding-bottom: 20px;
+    line-height: 150%;
+    font-size: 50px;
 }
 article {
     display: inline-block;
     color: #f0d3d7;
+    line-height: 150%;
 }
 aside {
     display: inline-block;
     color: #f0d3d7;
     font-size: 30px;
     justify-content: flex-end;
+    line-height: 150%;
+    padding-left: 10px;
 }
 img {
     float:right;
@@ -29,12 +34,16 @@ img {
 h2 {
     color: #F0D3D7;
     padding-left: 10px;
+    line-height: 150%;
 }
 body {
     background-color: #120D31;
     display: block;
     padding-bottom: 20px;
     margin: 0px;
+    font-size: 18px;
+    line-height: 150%;
+    color: #F0D3D7;
 }
 body > p {
     font-family: Arial, sans-serif;
