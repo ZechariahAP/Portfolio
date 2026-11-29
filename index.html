@@ -1,59 +1,186 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zechariah's Portfolio</title>
+    <title>Zechariah | Developer Portfolio</title>
     <link rel="stylesheet" href="Styles.css">
 </head>
-<header>
-    <nav class="navbar">
-        <ul>
-            <li>
-                <a href="https://zechariahap.github.io/Portfolio/index.html">Home</a>
-                <a href="https://zechariahap.github.io/Portfolio/Contact.html">Contact</a>
-                <a href="https://zechariahap.github.io/Portfolio/Feedback.html">Feedback</a>
-                <a href="https://zechariahap.github.io/Portfolio/Projects.html">Projects</a>
-            </li>
-        </ul>
-    </nav>
-</header>
+
 <body>
-    <h1 class="PageTitle">
-        Welcome to My Portfolio!
-    </h1>
-    <h1 class="jobtitle">Software Application Developer</h1><br>
-    <img src="images/portfoliopic.jpg" alt="A man wearing glasses, outside in natural lighting." width="360px" height="300px">
-    <h2>Introductions</h2>
-        <p>Hello, my name is Zechariah, a passionate developer with experience in creating engaging web applications. I am currently seeking new opportunities to contribute my skills and grow as a professional.</p>
-        <p>As you explore my portfolio, you'll find a collection of projects that showcase my abilities and creativity.</p>
-        <p>If you have any questions or would like to collaborate, feel free to reach out! You may contact me using any of the following methods provided on my Contact Info page.</p>
-        <h1 class="skills">Skills</h1>
-            <ul class="skillslist">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React</li>
-                <li>Node.js</li>
-                <li>Python</li>
-            </ul >
-            <ul class="skillslist">
-                <li>Git</li>
-                <li>SQL</li>
-                <li>RESTful APIs</li>
-                <li>Agile Methodologies</li>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/ZPlogo.png" alt="ZP Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Projects.html">Projects</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="Feedback.html">Feedback</a></li>
             </ul>
-            <ul class="skillslist">
-                <li>Problem Solving</li>
-                <li>Team Collaboration</li>
-                <li>Communication</li>
-            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-text">
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>
+                    Hello, I'm <span>Zechariah.</span>
+                </h1>
+
+                <h2 class="hero-title">
+                    Software Application Developer
+                </h2>
+
+                <p class="hero-description">
+                    I'm a passionate developer interested in building
+                    engaging applications, solving problems, and turning
+                    creative ideas into functional digital experiences.
+                    I'm always learning, growing, and looking for new
+                    opportunities to expand my skills.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="Projects.html" class="btn btn-primary">
+                        View My Projects
+                    </a>
+
+                    <a href="Contact.html" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/portfoliopic.jpg"
+                     alt="Zechariah outdoors wearing glasses">
+            </div>
+
+        </section>
+
+        <!-- Introduction Section -->
+        <section class="about-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    Hello, my name is Zechariah. I enjoy software development
+                    and creating applications that are both useful and
+                    engaging. I have experience working with web technologies
+                    and programming languages, and I enjoy continuously
+                    challenging myself to learn something new.
+                </p>
+
+                <p>
+                    My goal is to continue growing as a developer,
+                    strengthening my technical skills, and contributing
+                    to projects where I can make a meaningful impact.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I BRING</p>
+                <h2>My Skills</h2>
+                <p class="section-description">
+                    Technologies, tools, and strengths I bring to development.
+                </p>
+            </div>
+
+            <div class="skills-container">
+
+                <article class="skill-card">
+                    <h3>Web Development</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Programming &amp; Backend</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Node.js</li>
+                        <li>SQL</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Tools &amp; Professional</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>Agile Methodologies</li>
+                        <li>Problem Solving</li>
+                        <li>Team Collaboration</li>
+                        <li>Communication</li>
+                    </ul>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="contact-cta">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>Have a project or opportunity in mind?</h2>
+
+            <p>
+                I'm always open to connecting, collaborating, and
+                exploring new opportunities.
+            </p>
+
+            <a href="Contact.html" class="btn btn-primary">
+                Get In Touch
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <img src="images/ZPlogo.png" alt="ZP Logo" class="footer-logo">
+
+        <p>Designed and developed by Zechariah.</p>
+
+        <nav class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="Projects.html">Projects</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Feedback.html">Feedback</a>
+        </nav>
+
+        <p class="copyright">
+            &copy; 2026 Zechariah. All rights reserved.
+        </p>
+
+    </footer>
+
 </body>
-<footer>
-  <p>© 2026 My Website</p>
-  <address>Contact: info@mywebsite.com</address>
-  <nav>
-    <a href="about.html">About Us</a> |
-    <a href="privacy.html">Privacy Policy</a>
-  </nav>
-</footer>
 </html>
