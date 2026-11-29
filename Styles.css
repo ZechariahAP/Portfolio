@@ -841,3 +841,79 @@ a {
         width: 100%;
     }
 }
+
+/* =========================================
+   PRIVACY POLICY PAGE
+========================================= */
+
+.privacy-section {
+    padding: 20px 10% 80px;
+}
+
+.privacy-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    background: linear-gradient(145deg, #302F4D, #211D3F);
+    border: 1px solid #A57982;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.privacy-updated {
+    color: #A57982;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.privacy-card h2 {
+    color: #F0D3D7;
+    font-size: 23px;
+    margin-top: 35px;
+    padding-left: 0;
+    text-shadow: -2px 2px 0 black;
+}
+
+.privacy-card p,
+.privacy-card li {
+    color: #D8C5D5;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.privacy-card ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.privacy-card li {
+    margin-bottom: 8px;
+}
+
+.privacy-card > .btn {
+    margin-top: 20px;
+}
+
+/* Privacy mobile layout */
+
+@media (max-width: 650px) {
+
+    .privacy-section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .privacy-card {
+        padding: 25px 20px;
+    }
+
+    .privacy-card h2 {
+        font-size: 20px;
+    }
+
+    .privacy-card p,
+    .privacy-card li {
+        font-size: 15px;
+    }
+}
