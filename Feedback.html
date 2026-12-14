@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share feedback on Zechariah’s developer 
+    portfolio. Rate the website, choose your favorite section, and suggest improvements.">
     <title>Feedback | Zechariah's Portfolio</title>
     <link rel="stylesheet" href="Styles.css">
 </head>
@@ -46,24 +48,33 @@
                 projects, and overall user experience.
             </p>
 
-            <form action="#" method="post" class="feedback-form">
+            <form class="feedback-form" id="feedbackForm">
 
                 <div class="form-group">
                     <label for="name">Name</label>
-                    <input type="text"
-                           id="name"
-                           name="name"
-                           placeholder="Your name"
-                           autocomplete="name">
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your name"
+                        autocomplete="name"
+                        minlength="2"
+                        maxlength="60"
+                        pattern=".*\S.*"
+                        title="Enter at least 2 characters and do not use only spaces."
+                        required>
                 </div>
 
                 <div class="form-group">
                     <label for="email">Email Address</label>
-                    <input type="email"
-                           id="email"
-                           name="email"
-                           placeholder="you@example.com"
-                           autocomplete="email">
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        maxlength="254"
+                        required>
                 </div>
 
                 <div class="form-group">
@@ -92,10 +103,14 @@
 
                 <div class="form-group">
                     <label for="comments">Comments or Suggestions</label>
-                    <textarea id="comments"
-                              name="comments"
-                              rows="6"
-                              placeholder="Tell me what you think or suggest improvements..."></textarea>
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        rows="6"
+                        placeholder="Tell me what you think or suggest improvements..."
+                        minlength="10"
+                        maxlength="1000"
+                        required></textarea>
                 </div>
 
                 <div class="form-group checkbox-group">

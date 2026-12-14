@@ -58,20 +58,36 @@ a {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 10px;
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
 .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 12px;
     color: #EC748C;
     font-size: 16px;
     transition: 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: #A57982;
+    color: #F0D3D7;
+}
+
+.nav-links a.active {
+    color: #F0D3D7;
+    border-bottom: 2px solid #A57982;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #F0D3D7;
+    outline-offset: 4px;
 }
 
 /* =========================================
@@ -377,18 +393,27 @@ a {
 
     .navbar {
         flex-direction: column;
-        gap: 15px;
-        padding: 15px;
+        gap: 12px;
+        padding: 15px 10px;
     }
 
     .nav-links {
+        display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 12px;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .nav-links li {
+        display: flex;
     }
 
     .nav-links a {
-        font-size: 14px;
+        min-height: 46px;
+        padding: 12px 14px;
+        font-size: 15px;
     }
 
     .hero {
