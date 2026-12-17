@@ -413,7 +413,7 @@ button:focus-visible {
     .nav-links a {
         min-height: 46px;
         padding: 12px 14px;
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .hero {
@@ -579,7 +579,7 @@ button:focus-visible {
 }
 
 .project-tags span {
-    font-size: 13px;
+    font-size: 14px;
     color: #F0D3D7;
     background-color: #120D31;
     border: 1px solid #A57982;
@@ -597,8 +597,67 @@ button:focus-visible {
 }
 
 .project-links .btn {
-    font-size: 14px;
+    font-size: 16px;
     padding: 9px 16px;
+}
+
+/* =========================================
+   PROJECT OVERVIEW TABLE
+========================================= */
+
+.project-overview {
+    padding: 10px 10% 70px;
+}
+
+.table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #A57982;
+    border-radius: 10px;
+    background-color: rgba(48, 47, 77, 0.55);
+}
+
+.project-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    color: #F0D3D7;
+    text-align: left;
+}
+
+.project-table caption {
+    padding: 12px;
+    color: #D8C5D5;
+    text-align: left;
+    font-size: 16px;
+}
+
+.project-table th,
+.project-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #A57982;
+    vertical-align: top;
+}
+
+.project-table thead th {
+    color: #F0D3D7;
+    background-color: #302F4D;
+}
+
+.project-table tbody th {
+    color: #F0D3D7;
+    font-weight: bold;
+}
+
+.project-table tbody tr:last-child th,
+.project-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 650px) {
+    .project-overview {
+        padding: 10px 7% 55px;
+    }
 }
 
 /* =========================================
@@ -793,7 +852,7 @@ button:focus-visible {
 }
 
 .checkbox-group label {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: normal;
 }
 
@@ -939,6 +998,6 @@ button:focus-visible {
 
     .privacy-card p,
     .privacy-card li {
-        font-size: 15px;
+        font-size: 16px;
     }
 }
