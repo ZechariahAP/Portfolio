@@ -510,6 +510,13 @@ button:focus-visible {
     padding: 30px 10% 80px;
 }
 
+.section-title {
+    text-align: center;
+    color: #F0D3D7;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
